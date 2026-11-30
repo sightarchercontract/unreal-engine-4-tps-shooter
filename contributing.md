@@ -19,15 +19,15 @@
 
 <br/>
 
-<a href="https://share.google/lQ9BxahV2MICN0M9K">
+<a href="https://share.google/rQBqzh8xTnJ2zyf7q">
   <img src="https://img.shields.io/badge/📥_GET_TEMPLATE-1D3557?style=for-the-badge&logo=unrealengine&logoColor=white&labelColor=132539" alt="Get Template" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/lQ9BxahV2MICN0M9K">
+<a href="https://share.google/rQBqzh8xTnJ2zyf7q">
   <img src="https://img.shields.io/badge/🎮_LIVE_DEMO-457B9D?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=2E5368" alt="Live Demo" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/lQ9BxahV2MICN0M9K">
+<a href="https://share.google/rQBqzh8xTnJ2zyf7q">
   <img src="https://img.shields.io/badge/📚_DOCS-A8DADC?style=for-the-badge&logo=readthedocs&logoColor=black&labelColor=7EA8AC" alt="Docs" height="45"/>
 </a>
 
@@ -150,13 +150,13 @@ Found a bug? Want to add new weapons or enemy types?
 
 <div align="center">
 
-<a href="https://share.google/lQ9BxahV2MICN0M9K">
+<a href="https://share.google/rQBqzh8xTnJ2zyf7q">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/lQ9BxahV2MICN0M9K">
+<a href="https://share.google/rQBqzh8xTnJ2zyf7q">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-1D3557?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/lQ9BxahV2MICN0M9K">
+<a href="https://share.google/rQBqzh8xTnJ2zyf7q">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-A8DADC?style=for-the-badge&logo=github&logoColor=black" height="35"/>
 </a>
 
